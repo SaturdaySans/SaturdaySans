@@ -98,7 +98,7 @@ reach out to me on discord @saturdaysev
 [![](https://visitcount.itsvg.in/api?id=SaturdaySans&icon=0&color=0)](https://visitcount.itsvg.in)
 
 
-# Pjsk addict
+# Prosekai
 ![Magirete](assets/image.png)
 
 # Desktops
