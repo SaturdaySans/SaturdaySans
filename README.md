@@ -1,6 +1,6 @@
 ![Saki](assets/Saki.png)
-# 💫 About Me:
-A student studying in Singapore, passionate in Devops & Networks :D! I enjoy ricing & experimenting with my server as a hobbyist~
+# About Me:
+Studying in Singapore, passionate in anything low level! I enjoy ricing & experimenting with my server as a hobbyist
 
 https://sev.saturday-s.com
 
@@ -9,7 +9,7 @@ Learning:
 - Service Meshing with Istio
 - Provisioning with Terraform
 
-Exploring:
+Exploring
 - GitOps with ArgoCD
 - Cloud platforms (AWS)
 - Configuration Management with Ansible
@@ -18,11 +18,9 @@ Exploring:
 - Artifact Management with Artifactory (JFrog)
 
 
-repos are private for security & privacy~
+repos are private for security & privacy
 
 reach out to me on discord @saturdaysev
-
-# Skills:
 
 ### Languages
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
@@ -100,5 +98,8 @@ reach out to me on discord @saturdaysev
 [![](https://visitcount.itsvg.in/api?id=SaturdaySans&icon=0&color=0)](https://visitcount.itsvg.in)
 
 
-# Desktops~
+# Pjsk addict
+![Magirete](assets/magirete.png)
+
+# Desktops
 ![My Desktop](assets/desktop.png)
