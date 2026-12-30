@@ -99,7 +99,7 @@ reach out to me on discord @saturdaysev
 
 
 # Pjsk addict
-![Magirete](assets/magirete.png)
+![Magirete](assets/image.png)
 
 # Desktops
 ![My Desktop](assets/desktop.png)
